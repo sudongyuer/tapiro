@@ -48,6 +48,9 @@ Reason: these preferences lived only in one machine's agent memory; work must re
 - One main session; new work runs as subagents in their own worktrees. Implementation screenshots go in the PR, not
   on the canvas.
 - Answer feedback with its implications, gaps and a recommendation, not only the literal change.
+- On a physical iPhone, sign in and set up the app yourself with agent-device; ask the owner only when the phone
+  blocks automation (the UI Automation passcode prompt, a locked phone) or for the destructive steps below. Reason: the
+  owner asked not to be called for device sign-in (2026-11-21); the rule lived only in one machine's agent memory.
 
 ## Boundaries
 
