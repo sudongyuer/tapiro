@@ -953,4 +953,5 @@ PR. A hook blocks opening the PR until the branch has one.
 | 2026-11-25 | owner blockers probe                    | 0                  | 0             | ~10 min (waiting on #246 rerun)                    | 0                       | 0                     |
 | 2026-11-26 | split sheet receipt layout              | 2 (owner review)   | 0             | pending                                            | 0                       | 0                     |
 | 2026-11-26 | build number leading zero               | 0                  | 2             | ~10 min (two submissions waited for a VALID build) | 0                       | 0                     |
+| 2026-12-01 | machine handover                        | 0                  | 0             | ~0                                                 | 0                       | 0                     |
 | 2026-11-22 | onboarding prototypes (running)         | 0                  | 3             | three prototype rounds without a direction         | 0                       | 3 (owner rejected)    |
